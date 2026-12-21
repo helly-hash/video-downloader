@@ -1,6 +1,8 @@
 # Media Downloader for macOS
-
 A desktop application for downloading video and audio using Python, Tkinter, FFmpeg and yt-dlp.
+
+## Download
+[Download Media Downloader for macOS](https://github.com/helly-hash/video-downloader/releases/latest)
 
 ## Features
 
